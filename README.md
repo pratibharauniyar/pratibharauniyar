@@ -31,6 +31,7 @@ Python
 
 ## 📌 Featured Projects
 - **Prashikhsha:** An AI-based learning platform designed to make learning accessible in multiple languages.
+- **YUKTI** A Platform where you not just only develop coding but also logical thinking.
 
 ## 🎨 Beyond Coding
 When I'm not coding, you'll find me exploring my creative side through mandala art, calligraphy, reading, writing, and music. I also enjoy chess and discovering new ideas that inspire me to think differently.
