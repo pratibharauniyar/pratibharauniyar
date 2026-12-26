@@ -9,7 +9,7 @@ I'm a Computer Science Engineering student at ABES Engineering College who loves
 - 🎓 B.Tech in Computer Science Engineering
 - 💻 Interested in Web Development and Problem Solving
 - 🧠 Currently strengthening my DSA and programming fundamentals
-- 🚀 Exploring backend development and new technologies
+- 🚀 Exploring backend development and new technologies, open source contribution
 - ✨ Curious by nature, creative by mind, and always ready to learn something new!
 
 ## 🛠️ Tech Stack & Tools
