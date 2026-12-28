@@ -30,7 +30,6 @@ Python
 - 🥈 Secured 2nd position in HackIndia Hackathon.
 
 ## 📌 Featured Projects
-- **Prashikhsha:** An AI-based learning platform designed to make learning accessible in multiple languages.
 - **YUKTI** A Platform where you not just only develop coding but also logical thinking.
 
 ## 🎨 Beyond Coding
