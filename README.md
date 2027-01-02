@@ -31,6 +31,7 @@ Python
 
 ## 📌 Featured Projects
 - **YUKTI** A Platform where you not just only develop coding but also logical thinking.
+
 -**Inventory and Stock-Out Analysis:** Developed an end-to-end inventory analytics solution using SQL/PL-SQL, Streamlit, and Power BI to monitor stock levels, identify stock-outs, and optimize reordering.
 
 ## 🎨 Beyond Coding
