@@ -1,7 +1,7 @@
 
 # Hi, I'm Pratibha Rauniyar! 
 
-### 💻 CSE Student| Creative Thinker
+### 💻 CSE Student | Creative Thinker
 
 ## 🌱 About Me
 I'm a Computer Science Engineering student at ABES Engineering College who loves exploring new ideas, solving problems, and turning creative thoughts into reality through technology. I'm passionate about learning, building projects, and continuously improving my technical skills.
